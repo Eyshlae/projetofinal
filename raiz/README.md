@@ -37,7 +37,3 @@ Se o seu MySQL tiver outra senha, altere a variável `$senha` nesse arquivo.
 - `carrinho.php`, `addcarrinho.php`, `vercarro.php`: carrinho de compras
 - `relatocli.php`: relatório de clientes
 - Pastas por categoria (`anel/`, `bags/`, `vinil/` etc.): produtos e imagens
-
-## Observação
-
-A pasta `moletons/imagem` não está incluída neste repositório por causa de nomes de arquivo muito longos, que o Windows não aceita.
